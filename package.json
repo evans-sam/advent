@@ -1,0 +1,19 @@
+{
+    "name": "advent2026",
+    "module": "index.ts",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "start": "bun index.ts",
+        "test": "bun test",
+        "lint": "biome check .",
+        "fix": "biome check --write ."
+    },
+    "devDependencies": {
+        "@biomejs/biome": "2.6.9",
+        "@types/bun": "latest"
+    },
+    "peerDependencies": {
+        "typescript": "^7"
+    }
+}
