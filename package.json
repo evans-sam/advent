@@ -7,7 +7,7 @@
         "start": "bun index.ts",
         "test": "bun test",
         "lint": "biome check .",
-        "fix": "biome check --write --unsafe ."
+        "fix": "biome check --write ."
     },
     "devDependencies": {
         "@biomejs/biome": "2.6.9",

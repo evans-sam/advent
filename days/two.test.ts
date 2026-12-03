@@ -15,12 +15,12 @@ describe("part1", () => {
 
 describe("part2", () => {
     test("The program vrvbvg could be rearranged into rvvvbg, a total distance of 33.", () => {
-        expect(part2('vrvbvg')).toBe(33)
-    })
+        expect(part2("vrvbvg")).toBe(33);
+    });
     test("The program groovyyoyo could be rearranged for a total distance of 55.", () => {
-        expect(part2('groovyyoyo')).toBe(55)
-    })
+        expect(part2("groovyyoyo")).toBe(55);
+    });
     test("The program roygbvroygbvroygbv could be rearranged for a total distance of 103.", () => {
-        expect(part2('roygbvroygbvroygbv')).toBe(103)
-    })
+        expect(part2("roygbvroygbvroygbv")).toBe(103);
+    });
 });
